@@ -1,0 +1,27 @@
+# VSCode
+.vscode/
+
+# Build e compilação do .NET
+**/bin/
+**/obj/
+
+# Arquivos de usuário (configurações locais)
+*.user
+*.suo
+
+# Logs e cache
+*.log
+*.vspscc
+*.vssscc
+
+# Imagens (caso não queira versionar assets locais)
+*.jpeg
+*.jpg
+*.png
+
+# Pasta oculta do Visual Studio (caso use)
+.vs/
+
+# Arquivos temporários do sistema
+Thumbs.db
+.DS_Store

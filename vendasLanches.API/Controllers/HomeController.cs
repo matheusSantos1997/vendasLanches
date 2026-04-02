@@ -1,10 +1,11 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
+using vendasLanches.API.Controllers.Customs;
 using vendasLanches.API.Models;
 
 namespace vendasLanches.API.Controllers;
 
-public class HomeController : Controller
+public class HomeController : CustomControllerBase
 {
     private readonly ILogger<HomeController> _logger;
 

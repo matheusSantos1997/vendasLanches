@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using vendasLanches.Application.Interfaces;
+using vendasLanches.Domain.Models;
 using vendasLanches.Infrastructure.Data.Interceptors;
 
 namespace vendasLanches.Infrastructure.Data.Context
@@ -44,6 +45,8 @@ namespace vendasLanches.Infrastructure.Data.Context
             );
             base.OnConfiguring(optionsBuilder);
         }
+
+        public DbSet<PurchaseCartItem> PurchaseCartItems { get; set; } = null!;
 
         public async Task<bool> CommitAsync(CancellationToken cancellationToken = default)
         {
